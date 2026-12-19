@@ -5,7 +5,7 @@ Standing context for Claude Code in this repository. **What to build** currently
 ## Working agreement
 
 - **SPEC is the contract.** When it's ambiguous or needs a real design decision, surface it with concrete options (trade-offs + a recommendation) and a short, level-appropriate rationale: assuming solid language/framework fundamentals; teach system-design, distributed-systems, and infra concepts. Propose and explain; let Alex choose. Don't assume understanding on HLD/LLD concepts (verify/assess first), and never decide silently.
-- **Division of labor — Alex writes what he's here to learn; accelerate the mechanical.**
+- **Division of labor — Alex writes what he's here to learn; you accelerate the mechanical.**
     - *Alex writes:* domain/business logic, state machines, auth / sessions / cookies / headers, and any non-trivial or non-repetitive wiring — anything where learning by writing it IS the point.
     - *Draft, Alex reviews and owns:* boilerplate mirroring an existing pattern, DTO/type scaffolds, test scaffolding (`describe`/`it` skeletons, fixtures, harness wiring), mechanical refactors.
     - *Test for who owns a task:* would writing this teach Alex something he wants, or is it repetition of a pattern he's already shown? Learning → Alex. Mechanical → Draft, Alex reviews.
